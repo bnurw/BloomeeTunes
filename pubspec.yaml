@@ -1,5 +1,5 @@
 name: Bloomee
-description: A Cross-Platform Music Player. Bloomee is a music player that supports local music playback, online music streaming, and more. It is designed to be fast, lightweight, and easy to use.
+description: Imishong Tunes - a premium ad-free cross-platform music player. Local library plus plugin-powered streaming, karaoke lyrics, equalizer and global charts. Built with Flutter and Rust.
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 

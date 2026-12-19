@@ -1,21 +1,20 @@
 <div align="center">
 
-<img src="./assets/docs/bloomeetunes_new_banner.png" alt="BloomeeTunes Banner" width="100%">
+<img src="./assets/docs/imishong-tunes-logo.svg" alt="Imishong Tunes logo" width="180">
 
-# 🌸 Bloomee
+# Imishong Tunes
 
 ### A unified local and plugin-first streaming music player
 #### Built with Flutter & Rust
 
 <p>
-  <a href="https://github.com/HemantKArya/BloomeeTunes/releases/latest"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/HemantKArya/BloomeeTunes?display_name=release&style=for-the-badge&color=f01d7c"></a>
-  <img alt="GitHub License" src="https://img.shields.io/github/license/HemantKArya/BloomeeTunes?style=for-the-badge&color=1881cc">
-  <img alt="GitHub Actions Workflow Status" src="https://img.shields.io/github/actions/workflow/status/HemantKArya/BloomeeTunes/checkout.yml?style=for-the-badge">
+  <a href="https://github.com/bnurw/BloomeeTunes/releases/latest"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/bnurw/BloomeeTunes?display_name=release&style=for-the-badge&color=f01d7c"></a>
+  <img alt="GitHub License" src="https://img.shields.io/github/license/bnurw/BloomeeTunes?style=for-the-badge&color=1881cc">
+  <img alt="GitHub Actions Workflow Status" src="https://img.shields.io/github/actions/workflow/status/bnurw/BloomeeTunes/checkout.yml?style=for-the-badge">
 </p>
 
 <p>
-  <img alt="SourceForge Downloads" src="https://img.shields.io/sourceforge/dt/bloomee?style=for-the-badge&logoSize=auto&label=DOWNLOADS(SF)">
-  <a href="https://github.com/HemantKArya/BloomeeTunes/releases/latest"><img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/HemantKArya/BloomeeTunes/total?style=for-the-badge&label=DOWNLOADS(GH)"></a>
+  <a href="https://github.com/bnurw/BloomeeTunes/releases/latest"><img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/bnurw/BloomeeTunes/total?style=for-the-badge&label=DOWNLOADS(GH)"></a>
 </p>
 
 <p>
@@ -24,19 +23,19 @@
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 </p>
 
-<a href="https://trendshift.io/repositories/11533" target="_blank"><img src="https://trendshift.io/api/badge/repositories/11533" alt="Bloomee on Trendshift" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/11533" target="_blank"><img src="https://trendshift.io/api/badge/repositories/11533" alt="Imishong Tunes on Trendshift" width="250" height="55"/></a>
 
 <br>
 <br>
 
-**Bloomee** is an experimental, open-source music player designed to give you absolute freedom over your audio.
+**Imishong Tunes** is an experimental, open-source music player designed to give you absolute freedom over your audio.
 Seamlessly mix your **local device music** with an infinite universe of streams powered by a secure, **Rust-backed plugin system**.
 
 **No ads. No interruptions. Just your tunes, your way.** 🌼🎵
 
 <br>
 
-### [🌐 Website](https://tunes.bloomeex.org) &nbsp;·&nbsp; [📥 Download](https://github.com/HemantKArya/BloomeeTunes/releases/latest) &nbsp;·&nbsp; [🌸 More from Bloomeex](https://bloomeex.org)
+### [📥 Download](https://github.com/bnurw/BloomeeTunes/releases/latest)
 
 </div>
 
@@ -55,28 +54,28 @@ Seamlessly mix your **local device music** with an infinite universe of streams 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/docs/playlistview.png" alt="Bloomee playlist view" width="100%">
+      <img src="./assets/docs/playlistview.png" alt="Imishong Tunes playlist view" width="100%">
       <br><sub><b>Playlist</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/docs/artistview.png" alt="Bloomee artist view" width="100%">
+      <img src="./assets/docs/artistview.png" alt="Imishong Tunes artist view" width="100%">
       <br><sub><b>Artist</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/docs/playerview.png" alt="Bloomee player view" width="100%">
+      <img src="./assets/docs/playerview.png" alt="Imishong Tunes player view" width="100%">
       <br><sub><b>Player</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/docs/lyricsview1.png" alt="Bloomee lyrics view" width="100%">
+      <img src="./assets/docs/lyricsview1.png" alt="Imishong Tunes lyrics view" width="100%">
       <br><sub><b>Lyrics</b></sub>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="./assets/docs/banner2BloomeScrnShot.png" alt="Bloomee screenshots" width="90%">
+  <img src="./assets/docs/banner2BloomeScrnShot.png" alt="Imishong Tunes screenshots" width="90%">
 </div>
 
 ---
@@ -84,12 +83,12 @@ Seamlessly mix your **local device music** with an infinite universe of streams 
 > [!WARNING]
 > **SECURITY WARNING: BEWARE OF FAKE WEBSITES!**
 >
-> Due to the app's popularity, several unofficial websites claim to be the "official" Bloomee site. The ONLY official websites maintained by me are:
+> **Imishong Tunes** is based on [BloomeeTunes](https://github.com/HemantKArya/BloomeeTunes) by HemantKArya, licensed under GPL-2.0. For the original upstream Bloomee app, the ONLY official websites maintained by its author are:
 >
 > - https://tunes.bloomeex.org
 > - https://hemantkarya.github.io/BloomeeTunes/
 >
-> These two URLs are the only official and safe sites for Bloomee. Do not trust other websites claiming to be official — unofficial sites may distribute modified APKs or malware. I am **not responsible** for any damage, privacy loss, or issues caused by downloading the app from third-party sources.
+> These two URLs are the only official and safe sites for the upstream Bloomee app. Imishong Tunes releases are published only from this repository. Do not trust other websites claiming to be official — unofficial sites may distribute modified APKs or malware. I am **not responsible** for any damage, privacy loss, or issues caused by downloading the app from third-party sources.
 
 ---
 
@@ -163,17 +162,8 @@ Seamlessly mix your **local device music** with an infinite universe of streams 
 <br>
 
 <p align="center">
-  <a href="https://github.com/HemantKArya/BloomeeTunes/releases/latest">
+  <a href="https://github.com/bnurw/BloomeeTunes/releases/latest">
     <img alt="GitHub Releases" src="https://img.shields.io/badge/GitHub_Releases-100000?style=for-the-badge&logo=github&logoColor=white" height="40"/>
-  </a>
-  &nbsp;
-  <a href="https://sourceforge.net/projects/bloomee/files/latest/download">
-    <img alt="Download BloomeeTunes" src="https://a.fsdn.com/con/app/sf-download-button" height="40">
-  </a>
-</p>
-<p align="center">
-  <a href="https://apt.izzysoft.de/fdroid/index/apk/ls.bloomee.musicplayer">
-    <img alt="izzyondroid" src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroidButtonGreyBorder.svg" height="45"/>
   </a>
 </p>
 
@@ -183,7 +173,7 @@ Seamlessly mix your **local device music** with an infinite universe of streams 
 
 ## 💖 Support the Development
 
-Bloomee is a passion project. I spend countless hours building, refining, and fixing bugs to give everyone a premium, ad-free music experience. If you love the app and want to see it grow, consider supporting my work!
+Imishong Tunes builds on the BloomeeTunes open-source project (GPL-2.0, by HemantKArya) to give everyone a premium, ad-free music experience.
 
 Every contribution, big or small, keeps the music playing. ☕🎶
 
@@ -203,18 +193,18 @@ Every contribution, big or small, keeps the music playing. ☕🎶
 
 ---
 
-## 🤝 Contribute to Bloomee
+## 🤝 Contribute to Imishong Tunes
 
 **Every note counts!** Whether you're a seasoned developer or a beginner (I am relatively new to Flutter myself!), your pull requests, bug reports, and feature suggestions are highly appreciated.
 
-Contributing to Bloomee is a great way to learn **Flutter, clean architecture, and BLoC patterns** in a real-world codebase.
+Contributing to Imishong Tunes is a great way to learn **Flutter, clean architecture, and BLoC patterns** in a real-world codebase.
 
 | Step | |
 |:---:|---|
 | **1. Discuss** | Open an Issue first to discuss your idea. |
 | **2. Fork & Clone** | Fork the `main` branch. |
 | **3. Branch & Build** | Create your feature branch. |
-| **4. Pull Request** | Submit a PR and let your code join the Bloomee symphony! |
+| **4. Pull Request** | Submit a PR and let your code join the Imishong Tunes symphony! |
 
 *Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.*
 
